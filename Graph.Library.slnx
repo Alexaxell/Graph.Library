@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Graph.Console/Graph.Console.csproj" />
+  <Project Path="Graph.Library/Graph.Library.csproj" />
+</Solution>
